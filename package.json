@@ -1,0 +1,42 @@
+{
+  "name": "hidden-agenda",
+  "version": "0.1.0",
+  "description": "Find content in your repo that talks to AI agents behind your readers' backs \u2014 hidden HTML comments, concealed elements, invisible unicode.",
+  "type": "module",
+  "bin": {
+    "hidden-agenda": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./lib/scan.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "scan": "node bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "prompt-injection",
+    "security",
+    "lint",
+    "ai-agents",
+    "llm",
+    "readme",
+    "mcp",
+    "supply-chain"
+  ],
+  "author": "Stu Mason <stu@stuartmason.co.uk> (https://stumason.dev)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StuMason/hidden-agenda.git"
+  }
+}

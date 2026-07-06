@@ -1,0 +1,20 @@
+name: "hidden-agenda"
+description: "Fail CI when repo content addresses or instructs AI agents invisibly (hidden comments, concealed elements, invisible unicode)."
+branding:
+  icon: "eye-off"
+  color: "orange"
+inputs:
+  paths:
+    description: "Space-separated paths to scan"
+    required: false
+    default: "."
+  fail-on:
+    description: "error | warn | never"
+    required: false
+    default: "error"
+runs:
+  using: "composite"
+  steps:
+    - name: Run hidden-agenda
+      shell: bash
+      run: npx --yes hidden-agenda@latest ${{ inputs.paths }} --fail-on ${{ inputs['fail-on'] }}
